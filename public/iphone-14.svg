@@ -1,0 +1,51 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A" />
+      <stop offset="0.55" stop-color="#334155" />
+      <stop offset="1" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="phone" x1="380" y1="160" x2="820" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B" />
+      <stop offset="1" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="screen" x1="430" y1="230" x2="770" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC" />
+      <stop offset="0.45" stop-color="#E2E8F0" />
+      <stop offset="1" stop-color="#CBD5E1" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 450) rotate(90) scale(380 460)">
+      <stop stop-color="#FDBA74" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#FDBA74" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" rx="48" fill="url(#bg)" />
+  <circle cx="340" cy="180" r="160" fill="#F97316" fill-opacity="0.22" />
+  <circle cx="930" cy="240" r="200" fill="#F8FAFC" fill-opacity="0.08" />
+  <ellipse cx="600" cy="460" rx="260" ry="330" fill="url(#glow)" />
+
+  <g filter="url(#shadow)">
+    <rect x="395" y="120" width="410" height="720" rx="78" fill="url(#phone)" />
+    <rect x="420" y="165" width="360" height="630" rx="54" fill="url(#screen)" />
+    <rect x="544" y="138" width="112" height="12" rx="6" fill="#64748B" />
+    <circle cx="600" cy="770" r="26" fill="#1E293B" fill-opacity="0.55" />
+
+    <circle cx="500" cy="235" r="18" fill="#0F172A" fill-opacity="0.35" />
+    <circle cx="560" cy="235" r="18" fill="#0F172A" fill-opacity="0.35" />
+    <circle cx="620" cy="235" r="18" fill="#0F172A" fill-opacity="0.35" />
+
+    <path d="M470 420C520 355 680 355 730 420C780 485 740 590 600 610C460 590 420 485 470 420Z" fill="#111827" fill-opacity="0.12" />
+    <path d="M520 390C555 368 645 368 680 390C715 412 720 462 700 505C675 560 625 585 600 588C575 585 525 560 500 505C480 462 485 412 520 390Z" fill="#111827" fill-opacity="0.18" />
+    <circle cx="600" cy="470" r="92" fill="#F97316" fill-opacity="0.18" />
+    <circle cx="600" cy="470" r="58" fill="#FB7185" fill-opacity="0.28" />
+    <path d="M565 300H635L618 350H582L565 300Z" fill="#0F172A" fill-opacity="0.12" />
+  </g>
+
+  <text x="600" y="860" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#F8FAFC">iPhone 14</text>
+  <defs>
+    <filter id="shadow" x="320" y="80" width="560" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#020617" flood-opacity="0.45" />
+    </filter>
+  </defs>
+</svg>
